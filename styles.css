@@ -147,30 +147,34 @@ nav ul li a:hover {
 }
 
 .project-container {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
     gap: 20px;
-    align-items: flex-start;
+    max-width: 1140px;
+    margin-inline: auto;
 }
 
 .project-card {
+    display: flex;
+    flex-direction: column;
     background: #020014;
     border-radius: 10px;
     padding: 15px;
-    width: 250px;
+    min-width: 0;
     box-shadow: 0px 4px 10px rgba(162, 191, 254, 0.7);
-    transition: 0.3s;
+    transition: box-shadow 0.3s;
 }
 
 .project-card:hover {
-    transform: translateY(-5px);
+    box-shadow: 0px 4px 14px rgba(162, 191, 254, 0.85);
 }
 
 .project-card img {
     display: block;
     width: 100%;
-    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background: #10101f;
     border-radius: 5px;
 }
 
@@ -180,6 +184,8 @@ nav ul li a:hover {
 }
 
 .project-card p {
+    margin-top: 10px;
+    line-height: 1.6;
     font-size: 0.9rem;
     color: #bbb;
 }
@@ -197,39 +203,34 @@ html {
     line-height: 1.4;
 }
 
-.project-card-featured {
-    width: 520px;
-    max-width: 100%;
-}
-
-.project-card-featured img {
-    object-fit: contain;
-}
-
-.project-card figcaption {
-    margin-top: 8px;
-    font-size: 0.8rem;
-    color: #bbb;
-}
-
-.project-card p {
-    margin-top: 10px;
-    line-height: 1.6;
-}
-
 .project-card .project-label {
     color: #a2bffe;
     font-weight: 600;
 }
 
-.project-card {
-    display: flex;
-    flex-direction: column;
-    align-self: stretch;
-}
-
 .project-card .description {
     margin-bottom: 16px;
+    text-align: left;
+    color: white;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-top: 8px;
+}
+
+.project-card .description p {
+    color: inherit;
+}
+
+.project-card ul.description {
+    padding-left: 1.2em;
+}
+
+.project-card .description li + li {
+    margin-top: 0.5em;
+}
+
+.project-card .project-meta {
+    font-size: 0.85rem;
 }
 
 .project-link {
@@ -272,12 +273,6 @@ a:focus-visible {
     background: #a2bffe;
     color: #020014;
 }
-.project-card p.description {
-    color: white;
-    font-size: 0.9rem;
-    margin-top: 5px;
-}
-
 section {
     scroll-margin-top: 90px;
 }
@@ -318,10 +313,6 @@ footer {
       margin-bottom: 10px;
     }
 
-    .project-card {
-      width: 100%;
-      max-width: 520px;
-    }
   }
 
 @media (max-width: 480px) {
