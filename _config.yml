@@ -1,0 +1,5 @@
+exclude:
+  - "*.pdf"
+  - "*.doc"
+  - "*.docx"
+  - "MY_CV.pdf"

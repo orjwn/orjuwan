@@ -4,7 +4,7 @@
 
 ![HTML · CSS · JavaScript](docs/oa-stack.svg)
 
-My personal website showcasing my projects, experience, education, and CV.
+My personal website showcasing my projects, experience, education and contact links.
 
 ## Website
 [Visit my portfolio](https://orjuwanalmotarafi.com)
@@ -26,7 +26,7 @@ Open [the local website](http://127.0.0.1:8080/). No build step is required. Fon
 
 ![Content → Page layout → Browser](docs/oa-flow.svg)
 
-Edit [index.html](index.html) for project links and content and [styles.css](styles.css) for layout. Check the project cards, CV download and section links at desktop and mobile widths. Review any personal information in the CV before publishing a replacement.
+Edit [index.html](index.html) for project links and content and [styles.css](styles.css) for layout. Check the project cards, contact links and section links at desktop and mobile widths.
 
 The custom domain is recorded in `CNAME`. Keep that file unchanged during content updates.
 
